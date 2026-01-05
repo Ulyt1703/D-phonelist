@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/D-phonelist/static/css/main.525a98ce.css",
+    "main.js": "/D-phonelist/static/js/main.61e03387.js",
+    "static/js/453.a25b3e8f.chunk.js": "/D-phonelist/static/js/453.a25b3e8f.chunk.js",
+    "index.html": "/D-phonelist/index.html",
+    "main.525a98ce.css.map": "/D-phonelist/static/css/main.525a98ce.css.map",
+    "main.61e03387.js.map": "/D-phonelist/static/js/main.61e03387.js.map",
+    "453.a25b3e8f.chunk.js.map": "/D-phonelist/static/js/453.a25b3e8f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.525a98ce.css",
+    "static/js/main.61e03387.js"
+  ]
+}
